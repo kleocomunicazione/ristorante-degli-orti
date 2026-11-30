@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+sito-completo.html
+# note interne di progetto: restano nell'archivio Kleo, il repository è pubblico
+CLAUDE.md
