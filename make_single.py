@@ -20,10 +20,11 @@ body = (header
 
 # collegamenti interni: tutto diventa un indirizzo # nello stesso file
 body = body.replace('href="menu.html#', 'href="#').replace('href="menu.html"', 'href="#menu"')
-body = body.replace('href="index.html#', 'href="#').replace('href="index.html"', 'href="#home"')
+body = body.replace('href="./#', 'href="#').replace('href="./"', 'href="#home"')
+body = body.replace('href="privacy.html"', 'href="https://www.ristorantedegliorti.it/privacy.html"')
 body = body.replace(' aria-current="page"', '')
 
-doc = head + "<body>" + body
+doc = head.replace("<html ", '<html data-single="1" ', 1) + "<body>" + body
 doc = doc.replace("<title>Ristorante degli Orti · Cucina umbra nel centro di Assisi</title>",
                   "<title>Ristorante degli Orti · Assisi</title>")
 doc = re.sub(r'\s(srcset|sizes|imagesrcset|imagesizes)="[^"]*"', "", doc)
@@ -58,6 +59,6 @@ addEventListener('hashchange',route);route();
 """
 js = open("script.js", encoding="utf-8").read()
 doc = doc.replace('<script src="script.js" defer></script>', "<script>" + js + router + "</script>")
-assert 'src="img/' not in doc and "url(fonts/" not in doc and "href=\"menu.html" not in doc and "href=\"index.html" not in doc
+assert 'href="./' not in doc and 'src="img/' not in doc and "url(fonts/" not in doc and "href=\"menu.html" not in doc 
 open("sito-completo.html", "w", encoding="utf-8").write(doc)
 print("sito-completo.html", round(len(doc) / 1024), "KB")

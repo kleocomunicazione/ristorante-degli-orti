@@ -1,11 +1,12 @@
 <!DOCTYPE html>
-<html lang="it" data-lang="it">
+<html lang="it" data-lang="it" data-title-it="Ristorante degli Orti · Cucina umbra nel centro di Assisi" data-title-en="Ristorante degli Orti · Umbrian restaurant in Assisi’s old town">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Ristorante degli Orti · Cucina umbra nel centro di Assisi</title>
 <meta name="description" content="Ristorante in Salita degli Orti, nel centro storico di Assisi, dal 1985: strangozzi, taglieri con torta al testo, secondi al forno, piatti vegetariani e vini umbri. Prenotazioni: 075 812549.">
 <link rel="canonical" href="https://www.ristorantedegliorti.it/">
+<link rel="alternate" hreflang="it" href="https://www.ristorantedegliorti.it/"><link rel="alternate" hreflang="en" href="https://www.ristorantedegliorti.it/en/"><link rel="alternate" hreflang="x-default" href="https://www.ristorantedegliorti.it/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Ristorante degli Orti">
 <meta property="og:title" content="Ristorante degli Orti · Cucina umbra nel centro di Assisi"><meta property="og:description" content="Ristorante in Salita degli Orti, nel centro storico di Assisi, dal 1985: strangozzi, taglieri con torta al testo, secondi al forno, piatti vegetariani e vini umbri. Prenotazioni: 075 812549.">
 <meta property="og:url" content="https://www.ristorantedegliorti.it/"><meta property="og:image" content="https://www.ristorantedegliorti.it/img/og-ristorante-degli-orti.jpg">
@@ -15,7 +16,7 @@
 <link rel="preload" href="fonts/imfell-dp-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/abhaya-400.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Restaurant","name":"Ristorante degli Orti","url":"https://www.ristorantedegliorti.it/","image":"https://www.ristorantedegliorti.it/img/og-ristorante-degli-orti.jpg",
+{"@context":"https://schema.org","@type":"Restaurant","name":"Ristorante degli Orti","url":"https://www.ristorantedegliorti.it/","image":"https://www.ristorantedegliorti.it/img/og-ristorante-degli-orti.jpg","logo":"https://www.ristorantedegliorti.it/img/icon-512.png",
 "telephone":"+39 075 812549","email":"info@ristorantedegliortiassisi.com",
 "address":{"@type":"PostalAddress","streetAddress":"Salita degli Orti 8","addressLocality":"Assisi","postalCode":"06081","addressRegion":"PG","addressCountry":"IT"},
 "servesCuisine":["Cucina umbra","Italiana"],"foundingDate":"1985","acceptsReservations":"True","hasMenu":"https://www.ristorantedegliorti.it/menu.html",
@@ -82,13 +83,13 @@ nav.main{display:flex;gap:2px;margin-left:auto}
 nav.main a{text-decoration:none;font-size:18px;font-weight:600;padding:10px 12px}
 nav.main a:hover,nav.main a[aria-current=page]{color:var(--leaf);text-decoration:underline}
 .lang{display:flex;font-size:16px;font-weight:600}
-.lang button{font:inherit;min-height:44px;min-width:44px;border:0;background:none;color:var(--muted);cursor:pointer;text-decoration:none}
-.lang button[aria-pressed=true]{color:var(--ink);text-decoration:underline;text-underline-offset:5px}
+.lang button,.lang a{font:inherit;min-height:44px;min-width:44px;border:0;background:none;color:var(--muted);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.lang button[aria-pressed=true],.lang a[aria-current=true]{color:var(--ink);text-decoration:underline;text-underline-offset:5px}
 .top .call{min-height:44px;padding:0 16px;font-size:17px}
 @media(max-width:880px){nav.main,.top .call{display:none}.lang{margin-left:auto}}
 /* apertura */
 .hero-img{width:100%;height:clamp(260px,62vh,640px);object-fit:cover;object-position:50% 30%}
-@media(max-width:820px){.hero-img{height:clamp(240px,44vh,380px);object-position:50% 40%}}
+@media(max-width:820px){.hero-img{height:clamp(200px,32vh,300px);object-position:50% 40%}}
 .intro{position:relative}
 .intro .wrap{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:start}
 .intro h1{font-size:clamp(34px,4.6vw,54px);padding-top:clamp(26px,4vw,44px)}
@@ -185,7 +186,7 @@ html[data-lang=en] .hours li.today b::after{content:" (today)"}
 .dn .nm{font-size:19px;font-weight:600;line-height:1.3}
 .meta{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
 .vg{width:17px;height:17px;fill:var(--leaf);flex:none}
-.alab{font-size:13px}
+.al{margin:2px 0 0;font-size:14px;color:var(--muted)}.alab{font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin-right:2px}
 .itn{display:block;font-weight:400;font-style:italic;font-size:15px;color:var(--muted)}
 .ds{margin:2px 0 0;color:var(--muted);font-size:16px;line-height:1.4}
 .st{color:var(--wood);font-weight:800;margin-left:1px}
@@ -200,9 +201,6 @@ html[data-lang=en] .hours li.today b::after{content:" (today)"}
 .mfig figcaption{padding-top:6px}.mfig .hand{font-size:32px}
 .notes{margin-top:40px;padding-top:20px;border-top:1px solid var(--rule);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;font-size:15px;color:var(--muted)}
 .notes p{margin:0 0 8px}
-details.leg summary{cursor:pointer;font-weight:600;color:var(--ink);font-size:17px;min-height:44px;display:flex;align-items:center}
-details.leg ol{list-style:none;padding:0;margin:6px 0 10px;columns:2 150px;column-gap:16px}
-details.leg li{padding:2px 0}details.leg b{display:inline-block;width:1.6em;color:var(--wood)}
 @media(max-width:700px){.notes{grid-template-columns:minmax(0,1fr)}}
 .book{background:var(--band);color:var(--bandink)}
 .book h2{color:#e9cfa2}.book p{color:var(--bandmuted);max-width:56ch}
@@ -211,8 +209,8 @@ details.leg li{padding:2px 0}details.leg b{display:inline-block;width:1.6em;colo
 footer{background:#10201a;color:#d6cdbb;padding:44px 0 120px;font-size:16px}
 footer .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
 footer img{width:170px;height:auto;display:block!important}
-footer a{color:#fff}
-footer p{margin:0 0 6px}
+footer a{color:#fff;display:inline-block;padding:10px 0}
+footer p{margin:0}
 footer .wrap.legal{display:block;border-top:1px solid #2b3f33;margin-top:28px;padding-top:16px;font-size:14px;color:#a99f8c}
 @media(max-width:800px){footer .wrap{grid-template-columns:minmax(0,1fr)}}
 @media(min-width:881px){footer{padding-bottom:44px}}
@@ -222,19 +220,28 @@ footer .wrap.legal{display:block;border-top:1px solid #2b3f33;margin-top:28px;pa
 .abar a svg{width:20px;height:20px;fill:currentColor;flex:none}
 .abar a.pri{background:var(--leaf);border-color:var(--leaf);color:var(--onleaf)}
 @media(max-width:880px){.abar{display:grid}}
+
+.mapnote{font-size:15px}
+.gl-h{font-size:clamp(24px,3vw,30px);color:var(--wood);margin:0 0 10px;scroll-margin-top:140px}
+.notes .gloss{border-left:0;padding-left:0}
+.legalpage{padding:clamp(36px,5vw,64px) 0 64px}
+.legalpage .narrow{max-width:760px}
+.legalpage h1{font-size:clamp(36px,5vw,56px);color:var(--wood);margin:0 0 8px}
+.legalpage h2{font-size:clamp(22px,2.6vw,28px);margin:32px 0 8px}
+.legalpage .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
 </style>
 </head>
 <body><a class="sr skip" href="#main"><span class="it">Vai al contenuto</span><span class="en" lang="en">Skip to content</span></a>
 <header class="top"><div class="wrap">
- <a class="logo" href="index.html" aria-label="Ristorante degli Orti, pagina iniziale" data-en-aria-label="Ristorante degli Orti, home page"><img class="lv" src="img/logo-verde-260.webp" alt="Ristorante degli Orti" width="260" height="108"><img class="lc" src="img/logo-crema-260.webp" alt="" width="260" height="108"></a>
- <nav class="main" aria-label="Principale" data-en-aria-label="Main">
+ <a class="logo" href="./" aria-label="Ristorante degli Orti, pagina iniziale" data-it-aria-label="Ristorante degli Orti, pagina iniziale" data-en-aria-label="Ristorante degli Orti, home page"><img class="lv" src="img/logo-verde-260.webp" alt="Ristorante degli Orti" width="260" height="108"><img class="lc" src="img/logo-crema-260.webp" alt="" width="260" height="108"></a>
+ <nav class="main" aria-label="Principale" data-it-aria-label="Principale" data-en-aria-label="Main">
   <a href="#ristorante"><span class="it">Il ristorante</span><span class="en" lang="en">The restaurant</span></a><a href="menu.html">Menu</a><a href="#orari"><span class="it">Orari e indirizzo</span><span class="en" lang="en">Hours &amp; address</span></a>
  </nav>
- <div class="lang" role="group" aria-label="Lingua / Language"><button type="button" data-l="it" aria-pressed="true" lang="it" title="Italiano">IT</button><button type="button" data-l="en" aria-pressed="false" lang="en" title="English">EN</button></div>
- <a class="btn pri call" href="tel:+39075812549" title="Chiama per prenotare" data-en-title="Call to book"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1Z"/></svg>075 812549</a>
+ <nav class="lang" aria-label="Lingua / Language"><a data-l="it" href="./" hreflang="it" lang="it" title="Italiano" aria-current="true">IT</a><a data-l="en" href="en/" hreflang="en" lang="en" title="English">EN</a></nav>
+ <a class="btn pri call" href="tel:+39075812549" title="Chiama per prenotare" data-it-title="Chiama per prenotare" data-en-title="Call to book"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1Z"/></svg><span class="it">075 812549</span><span class="en" lang="en">+39 075 812549</span></a>
 </div></header>
 <main id="main">
-<img class="hero-img" src="img/vicolo-insegna-1080.webp" srcset="img/vicolo-insegna-800.webp 800w, img/vicolo-insegna-1080.webp 1080w, img/vicolo-insegna-1920.webp 1920w" sizes="100vw" width="1920" height="960" fetchpriority="high" alt="L’insegna di legno del Ristorante degli Orti nel vicolo di pietra, con un vaso di piante" data-en-alt="The wooden sign of Ristorante degli Orti in the stone lane, with a potted plant">
+<img class="hero-img" src="img/vicolo-insegna-1080.webp" srcset="img/vicolo-insegna-800.webp 800w, img/vicolo-insegna-1080.webp 1080w, img/vicolo-insegna-1920.webp 1920w" sizes="100vw" width="1920" height="960" fetchpriority="high" alt="L’insegna di legno del Ristorante degli Orti nel vicolo di pietra, con un vaso di piante" data-it-alt="L’insegna di legno del Ristorante degli Orti nel vicolo di pietra, con un vaso di piante" data-en-alt="The wooden sign of Ristorante degli Orti in the stone lane, with a potted plant">
 <div class="intro"><div class="wrap">
  <div>
   <h1><span class="it">Cucina umbra in Salita degli Orti, ad Assisi, dal 1985</span><span class="en" lang="en">Umbrian cooking on Salita degli Orti, Assisi, since 1985</span></h1>
@@ -259,30 +266,30 @@ footer .wrap.legal{display:block;border-top:1px solid #2b3f33;margin-top:28px;pa
   <p class="lead reviews"><span class="it">Cosa ne pensano i nostri ospiti: leggete le recensioni su </span><span class="en" lang="en">What our guests think: read the reviews on </span><a href="https://www.tripadvisor.it/Restaurant_Review-g187905-d1576167-Reviews-Ristorante_Degli_Orti_Assisi-Assisi_Province_of_Perugia_Umbria.html">Tripadvisor</a><span class="it"> e su </span><span class="en" lang="en"> and on </span><a href="https://www.google.com/maps/search/?api=1&amp;query=Ristorante+degli+Orti+Salita+degli+Orti+8+Assisi">Google</a>.</p>
  </div>
  <div class="photos">
-  <figure class="wide"><img src="img/sala-1400.webp" srcset="img/sala-800.webp 800w, img/sala-1400.webp 1400w" sizes="(max-width:820px) 92vw, 560px" width="1400" height="700" loading="lazy" alt="La sala principale con gli archi bianchi, il muro in pietra e i tavoli di legno" data-en-alt="The main dining room with white arches, a stone wall and wooden tables"></figure>
-  <figure><img src="img/insegna-vetrata-800.webp" srcset="img/insegna-vetrata-360.webp 360w, img/insegna-vetrata-500.webp 500w, img/insegna-vetrata-800.webp 800w" sizes="(max-width:820px) 46vw, 275px" width="800" height="1000" loading="lazy" alt="L’insegna in vetro colorato appesa all’esterno" data-en-alt="The stained-glass sign hanging outside"></figure>
-  <figure><img src="img/sala-angolo-800.webp" srcset="img/sala-angolo-360.webp 360w, img/sala-angolo-500.webp 500w, img/sala-angolo-800.webp 800w" sizes="(max-width:820px) 46vw, 275px" width="800" height="1000" loading="lazy" alt="Un tavolo apparecchiato e la lampada accesa in un angolo della sala" data-en-alt="A laid table and a lit lamp in a corner of the dining room"></figure>
+  <figure class="wide"><img src="img/sala-1400.webp" srcset="img/sala-800.webp 800w, img/sala-1400.webp 1400w" sizes="(max-width:820px) 92vw, 560px" width="1400" height="700" loading="lazy" alt="La sala principale con gli archi bianchi, il muro in pietra e i tavoli di legno" data-it-alt="La sala principale con gli archi bianchi, il muro in pietra e i tavoli di legno" data-en-alt="The main dining room with white arches, a stone wall and wooden tables"></figure>
+  <figure><img src="img/insegna-vetrata-800.webp" srcset="img/insegna-vetrata-360.webp 360w, img/insegna-vetrata-500.webp 500w, img/insegna-vetrata-800.webp 800w" sizes="(max-width:820px) 46vw, 275px" width="800" height="1000" loading="lazy" alt="L’insegna in vetro colorato appesa all’esterno" data-it-alt="L’insegna in vetro colorato appesa all’esterno" data-en-alt="The stained-glass sign hanging outside"></figure>
+  <figure><img src="img/sala-angolo-800.webp" srcset="img/sala-angolo-360.webp 360w, img/sala-angolo-500.webp 500w, img/sala-angolo-800.webp 800w" sizes="(max-width:820px) 46vw, 275px" width="800" height="1000" loading="lazy" alt="Un tavolo apparecchiato e la lampada accesa in un angolo della sala" data-it-alt="Un tavolo apparecchiato e la lampada accesa in un angolo della sala" data-en-alt="A laid table and a lit lamp in a corner of the dining room"></figure>
  </div>
 </div></section>
 
 <section class="dishes-sec" id="cucina" aria-labelledby="h-cucina"><div class="wrap">
  <div class="dhead"><h2 id="h-cucina"><span class="it">Dal menu</span><span class="en" lang="en">From the menu</span></h2><a class="more" href="menu.html"><span class="it">Il menu completo</span><span class="en" lang="en">See the full menu</span></a></div>
  <div class="dishes">
-  <figure class="big"><a href="menu.html#antipasti"><img src="img/tagliere-degli-orti-1000.webp" srcset="img/tagliere-degli-orti-400.webp 400w, img/tagliere-degli-orti-600.webp 600w, img/tagliere-degli-orti-1000.webp 1000w" sizes="(max-width:820px) 92vw, 460px" width="1000" height="667" loading="lazy" alt="Tagliere di salumi e formaggi umbri con torta al testo" data-en-alt="Sharing board of Umbrian cured meats and cheeses with torta al testo"><figcaption><span class="hand"><span class="it">Tagliere degli Orti</span><span class="en" lang="en">Degli Orti sharing board</span></span><small><span class="it">Salumi e formaggi umbri, bruschette, torta al testo</span><span class="en" lang="en">Umbrian cured meats and cheeses, bruschetta, torta al testo</span></small></figcaption></a></figure>
-  <figure><a href="menu.html#primi"><img src="img/strangozzi-al-tartufo-1000.webp" srcset="img/strangozzi-al-tartufo-400.webp 400w, img/strangozzi-al-tartufo-600.webp 600w, img/strangozzi-al-tartufo-1000.webp 1000w" sizes="(max-width:820px) 46vw, 330px" width="1000" height="667" loading="lazy" alt="Strangozzi al tartufo" data-en-alt="Strangozzi with truffle"><figcaption><span class="hand"><span class="it">Strangozzi al tartufo</span><span class="en" lang="en">Strangozzi with truffle</span></span><small><span class="it">Con tartufo scorzone di Assisi</span><span class="en" lang="en">With Assisi scorzone truffle</span></small></figcaption></a></figure>
-  <figure><a href="menu.html#secondi"><img src="img/maialino-al-forno-1000.webp" srcset="img/maialino-al-forno-400.webp 400w, img/maialino-al-forno-600.webp 600w, img/maialino-al-forno-1000.webp 1000w" sizes="(max-width:820px) 46vw, 330px" width="1000" height="667" loading="lazy" alt="Maialino al forno con insalata" data-en-alt="Roast suckling pig with salad"><figcaption><span class="hand"><span class="it">Maialino al forno</span><span class="en" lang="en">Roast suckling pig</span></span><small><span class="it">Arrotolato e cotto al forno</span><span class="en" lang="en">Rolled and oven-roasted</span></small></figcaption></a></figure>
-  <figure><a href="menu.html#dolci"><img src="img/cheesecake-frutti-di-bosco-1000.webp" srcset="img/cheesecake-frutti-di-bosco-400.webp 400w, img/cheesecake-frutti-di-bosco-600.webp 600w, img/cheesecake-frutti-di-bosco-1000.webp 1000w" sizes="(max-width:820px) 46vw, 330px" width="1000" height="667" loading="lazy" alt="Cheesecake ai frutti di bosco nel bicchiere" data-en-alt="Wild berry cheesecake served in a glass"><figcaption><span class="hand">Cheesecake</span><small><span class="it">Ai frutti di bosco, fatta in casa</span><span class="en" lang="en">Homemade, with wild berries</span></small></figcaption></a></figure>
+  <figure class="big"><a href="menu.html#antipasti"><img src="img/tagliere-degli-orti-1000.webp" srcset="img/tagliere-degli-orti-400.webp 400w, img/tagliere-degli-orti-600.webp 600w, img/tagliere-degli-orti-1000.webp 1000w" sizes="(max-width:820px) 92vw, 460px" width="1000" height="667" loading="lazy" alt="Tagliere di salumi e formaggi umbri con torta al testo" data-it-alt="Tagliere di salumi e formaggi umbri con torta al testo" data-en-alt="Sharing board of Umbrian cured meats and cheeses with torta al testo"><figcaption><span class="hand"><span class="it">Tagliere degli Orti</span><span class="en" lang="en">Degli Orti sharing board</span></span><small><span class="it">Salumi e formaggi umbri, bruschette, torta al testo</span><span class="en" lang="en">Umbrian cured meats and cheeses, bruschetta, torta al testo</span></small></figcaption></a></figure>
+  <figure><a href="menu.html#primi"><img src="img/strangozzi-al-tartufo-1000.webp" srcset="img/strangozzi-al-tartufo-400.webp 400w, img/strangozzi-al-tartufo-600.webp 600w, img/strangozzi-al-tartufo-1000.webp 1000w" sizes="(max-width:820px) 46vw, 330px" width="1000" height="667" loading="lazy" alt="Strangozzi al tartufo" data-it-alt="Strangozzi al tartufo" data-en-alt="Strangozzi with truffle"><figcaption><span class="hand"><span class="it">Strangozzi al tartufo</span><span class="en" lang="en">Strangozzi with truffle</span></span><small><span class="it">Con tartufo scorzone di Assisi</span><span class="en" lang="en">With Assisi scorzone truffle</span></small></figcaption></a></figure>
+  <figure><a href="menu.html#secondi"><img src="img/maialino-al-forno-1000.webp" srcset="img/maialino-al-forno-400.webp 400w, img/maialino-al-forno-600.webp 600w, img/maialino-al-forno-1000.webp 1000w" sizes="(max-width:820px) 46vw, 330px" width="1000" height="667" loading="lazy" alt="Maialino al forno con insalata" data-it-alt="Maialino al forno con insalata" data-en-alt="Roast suckling pig with salad"><figcaption><span class="hand"><span class="it">Maialino al forno</span><span class="en" lang="en">Roast suckling pig</span></span><small><span class="it">Arrotolato e cotto al forno</span><span class="en" lang="en">Rolled and oven-roasted</span></small></figcaption></a></figure>
+  <figure><a href="menu.html#dolci"><img src="img/cheesecake-frutti-di-bosco-1000.webp" srcset="img/cheesecake-frutti-di-bosco-400.webp 400w, img/cheesecake-frutti-di-bosco-600.webp 600w, img/cheesecake-frutti-di-bosco-1000.webp 1000w" sizes="(max-width:820px) 46vw, 330px" width="1000" height="667" loading="lazy" alt="Cheesecake ai frutti di bosco nel bicchiere" data-it-alt="Cheesecake ai frutti di bosco nel bicchiere" data-en-alt="Wild berry cheesecake served in a glass"><figcaption><span class="hand">Cheesecake</span><small><span class="it">Ai frutti di bosco, fatta in casa</span><span class="en" lang="en">Homemade, with wild berries</span></small></figcaption></a></figure>
  </div>
- <p class="trad-note"><span class="it">C’è anche il Menù della tradizione: strangozzi alla norcina o foglie d’ulivo al pesto d’erbette, poi salsiccia umbra o strapazzata di uova alle verdure, e sorbetto al limone. Acqua, un quarto di vino della casa e caffè sono inclusi.</span><span class="en" lang="en">There’s also a traditional set menu: strangozzi Norcia-style or olive-leaf pasta with herb pesto, followed by Umbrian sausage or scrambled eggs with vegetables, and a lemon sorbet to finish. Water, a quarter litre of house wine and coffee are included.</span></p>
+ <p class="trad-note"><span class="it">C’è anche il Menù della tradizione: strangozzi alla norcina o foglie d’ulivo al pesto d’erbette, poi salsiccia umbra o strapazzata di uova alle verdure, e sorbetto al limone. Acqua, un quarto di vino della casa, caffè e coperto sono inclusi.</span><span class="en" lang="en">There’s also a traditional set menu: strangozzi Norcia-style or olive-leaf pasta with herb pesto, followed by Umbrian sausage or scrambled eggs with vegetables, and a lemon sorbet to finish. Water, a quarter litre of house wine, coffee and cover charge are included.</span></p>
  <p class="gl-link"><a class="more" href="menu.html#parole"><span class="it">Strangozzi, torta al testo, scorzone: cosa sono</span><span class="en" lang="en">Strangozzi, torta al testo, scorzone: what they are</span></a></p>
 </div></section>
 
 <section class="visit" id="orari" aria-labelledby="h-orari"><div class="wrap">
- <h2 id="h-orari"><span class="it">Orari e indirizzo</span><span class="en" lang="en">Hours and address</span></h2>
+ <h2 id="h-orari"><span class="it">Orari e indirizzo</span><span class="en" lang="en">Hours &amp; address</span></h2>
  <div class="grid">
   <div>
-   <ul class="hours" id="hours" aria-label="Orari di apertura" data-en-aria-label="Opening hours"><li data-d="1"><b><span class="it">Lunedì</span><span class="en" lang="en">Monday</span></b><span class="h">12:30–15:00 · 19:30–21:30</span></li><li data-d="2"><b><span class="it">Martedì</span><span class="en" lang="en">Tuesday</span></b><span class="h">12:30–15:00 · 19:30–21:30</span></li><li data-d="3" class="cl"><b><span class="it">Mercoledì</span><span class="en" lang="en">Wednesday</span></b><span class="h"><span class="it">chiuso</span><span class="en" lang="en">closed</span></span></li><li data-d="4"><b><span class="it">Giovedì</span><span class="en" lang="en">Thursday</span></b><span class="h">12:30–15:00 · 19:30–21:30</span></li><li data-d="5"><b><span class="it">Venerdì</span><span class="en" lang="en">Friday</span></b><span class="h">12:30–15:00 · 19:30–21:30</span></li><li data-d="6"><b><span class="it">Sabato</span><span class="en" lang="en">Saturday</span></b><span class="h">12:30–15:00 · 19:30–21:30</span></li><li data-d="0"><b><span class="it">Domenica</span><span class="en" lang="en">Sunday</span></b><span class="h">12:30–15:00 · 19:30–21:30</span></li></ul>
-   <p class="hnote"><span class="it">Nei giorni festivi gli orari possono cambiare: nel dubbio, chiamate prima di venire.</span><span class="en" lang="en">Hours may change on public holidays: if in doubt, call before you come.</span></p>
+   <ul class="hours" id="hours" aria-label="Orari di apertura" data-it-aria-label="Orari di apertura" data-en-aria-label="Opening hours"><li data-d="1"><b><span class="it">Lunedì</span><span class="en" lang="en">Monday</span></b><span class="h">12:30–15:00 · 19:30–21:30</span></li><li data-d="2"><b><span class="it">Martedì</span><span class="en" lang="en">Tuesday</span></b><span class="h">12:30–15:00 · 19:30–21:30</span></li><li data-d="3" class="cl"><b><span class="it">Mercoledì</span><span class="en" lang="en">Wednesday</span></b><span class="h"><span class="it">chiuso</span><span class="en" lang="en">closed</span></span></li><li data-d="4"><b><span class="it">Giovedì</span><span class="en" lang="en">Thursday</span></b><span class="h">12:30–15:00 · 19:30–21:30</span></li><li data-d="5"><b><span class="it">Venerdì</span><span class="en" lang="en">Friday</span></b><span class="h">12:30–15:00 · 19:30–21:30</span></li><li data-d="6"><b><span class="it">Sabato</span><span class="en" lang="en">Saturday</span></b><span class="h">12:30–15:00 · 19:30–21:30</span></li><li data-d="0"><b><span class="it">Domenica</span><span class="en" lang="en">Sunday</span></b><span class="h">12:30–15:00 · 19:30–21:30</span></li></ul>
+   <p class="hnote" id="closure-note"><span class="it">Nei giorni festivi gli orari possono cambiare: nel dubbio, chiamate prima di venire.</span><span class="en" lang="en">Hours may change on public holidays: if in doubt, call before you come.</span></p>
    <div class="groups"><h3><span class="it">Gruppi e ricorrenze</span><span class="en" lang="en">Groups and celebrations</span></h3><p><span class="it">Per tavolate, compleanni e pranzi di gruppo chiamateci: decidiamo insieme sala e menu.</span><span class="en" lang="en">For large parties, birthdays and group lunches, give us a call and we’ll plan the room and the menu with you.</span></p></div>
   </div>
   <div>
@@ -294,10 +301,10 @@ footer .wrap.legal{display:block;border-top:1px solid #2b3f33;margin-top:28px;pa
     <li><b><span class="it">Parcheggio Porta Nuova</span><span class="en" lang="en">Porta Nuova car park</span></b> — <span class="it">all’ingresso sud-est del centro storico, aperto 24 ore; da Porta Nuova a Santa Chiara sono pochi minuti a piedi, in leggera salita.</span><span class="en" lang="en">at the south-east entrance to the old town, open 24 hours; from Porta Nuova to Santa Chiara it’s a short walk, gently uphill.</span> <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Parcheggio+Porta+Nuova+Assisi"><span class="it">Indicazioni</span><span class="en" lang="en">Directions</span></a></li>
    </ul>
    <div class="row"><a class="btn pri" href="https://www.google.com/maps/dir/?api=1&amp;destination=Ristorante+degli+Orti%2C+Salita+degli+Orti+8%2C+06081+Assisi+PG"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg><span class="it">Indicazioni per il ristorante</span><span class="en" lang="en">Directions to the restaurant</span></a><button class="btn" type="button" id="loadmap"><span class="it">Mostra la mappa</span><span class="en" lang="en">Show the map</span></button></div>
-   <p style="font-size:15px"><span class="it">La mappa è di Google e si carica solo se la aprite.</span><span class="en" lang="en">The map is from Google and only loads if you open it.</span></p>
+   <p class="mapnote"><span class="it">La mappa è di Google e si carica solo se la aprite: da quel momento Google riceve alcuni dati tecnici, come spiegato nella </span><span class="en" lang="en">The map is provided by Google and only loads if you open it; Google then receives some technical data, as explained in our </span><a href="privacy.html"><span class="it">pagina privacy</span><span class="en" lang="en">privacy notice</span></a>.</p>
    <div id="map"></div>
    <div class="contacts" id="contatti">
-    <p><span class="it">Prenotazioni</span><span class="en" lang="en">Bookings</span>: <a href="tel:+39075812549">075 812549</a></p>
+    <p><span class="it">Prenotazioni</span><span class="en" lang="en">Bookings</span>: <a href="tel:+39075812549"><span class="it">075 812549</span><span class="en" lang="en">+39 075 812549</span></a></p>
     <p>Email: <a href="mailto:info@ristorantedegliortiassisi.com">info@ristorantedegliortiassisi.com</a></p>
    </div>
   </div>
@@ -306,12 +313,12 @@ footer .wrap.legal{display:block;border-top:1px solid #2b3f33;margin-top:28px;pa
 </main>
 <footer><div class="wrap">
  <div><img src="img/logo-crema-260.webp" alt="Ristorante degli Orti, Assisi" width="260" height="108" loading="lazy"></div>
- <div><p>Salita degli Orti 8, 06081 Assisi (PG)</p><p><a href="tel:+39075812549">075 812549</a> · <a href="mailto:info@ristorantedegliortiassisi.com">info@ristorantedegliortiassisi.com</a></p><p><a href="menu.html">Menu</a> · <a href="#orari"><span class="it">Orari e indirizzo</span><span class="en" lang="en">Hours &amp; address</span></a></p></div>
+ <div><p>Salita degli Orti 8, 06081 Assisi (PG)</p><p><a href="tel:+39075812549"><span class="it">075 812549</span><span class="en" lang="en">+39 075 812549</span></a></p><p><a href="mailto:info@ristorantedegliortiassisi.com">info@ristorantedegliortiassisi.com</a></p><p><a href="menu.html">Menu</a> · <a href="#orari"><span class="it">Orari e indirizzo</span><span class="en" lang="en">Hours &amp; address</span></a></p></div>
  <div><p><a href="https://www.instagram.com/ristorantedegliorti/">Instagram</a> · <a href="https://www.facebook.com/ristorantedegliortiassisi">Facebook</a></p></div>
 </div>
-<div class="wrap legal">© 2026 Ristorante degli Orti S.n.c. · <span class="it">P.IVA</span><span class="en" lang="en">VAT no.</span> 03196490548 · <span class="it">Sito di</span><span class="en" lang="en">Website by</span> <a href="https://www.kleocomunicazione.it">Kleo Comunicazione</a></div>
+<div class="wrap legal">© 2026 Ristorante degli Orti S.n.c. · <span class="it">P.IVA</span><span class="en" lang="en">VAT no.</span> 03196490548 · <a href="privacy.html">Privacy</a> · <span class="it">Sito di</span><span class="en" lang="en">Website by</span> <a href="https://www.kleocomunicazione.it">Kleo Comunicazione</a></div>
 </footer>
-<nav class="abar" aria-label="Azioni rapide" data-en-aria-label="Quick actions">
+<nav class="abar" aria-label="Azioni rapide" data-it-aria-label="Azioni rapide" data-en-aria-label="Quick actions">
  <a class="pri" href="tel:+39075812549"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1Z"/></svg><span class="it">Chiama</span><span class="en" lang="en">Call</span></a>
  <a href="menu.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18H5Zm3 4v2h8V7Zm0 4v2h8v-2Zm0 4v2h5v-2Z"/></svg>Menu</a>
  <a href="#orari"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg><span class="it">Orari</span><span class="en" lang="en">Hours</span></a>

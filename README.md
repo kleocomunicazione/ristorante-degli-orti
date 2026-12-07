@@ -1,9 +1,9 @@
 # Ristorante degli Orti · Assisi
 
 Sito del Ristorante degli Orti, Salita degli Orti 8, Assisi. Realizzato da Kleo Comunicazione.
-Statico, due pagine (`index.html`, `menu.html`), bilingue italiano/inglese, senza dipendenze esterne.
+Statico, bilingue: pagine italiane alla radice (`index.html`, `menu.html`, `privacy.html`), inglesi in `en/`, più `404.html`. Senza dipendenze esterne.
 
-- **Modificare testi o menu:** si cambiano `menu_data.py`, `build.py` o `style.css`, poi `python3 build.py`. Le note di progetto complete (`CLAUDE.md`) sono nell'archivio di Kleo e non vanno caricate qui: il repository è pubblico.
+- **Modificare testi o menu:** si cambiano `menu_data.py`, `build.py`, `style.css` o `script.js`, poi `python3 build.py` (rigenera tutte le pagine e la sitemap). Le note di progetto complete (`CLAUDE.md`) sono nell'archivio di Kleo e non vanno caricate qui: il repository è pubblico.
 - **Il sito non contiene prezzi**, per scelta del cliente.
 
 ---
