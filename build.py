@@ -252,8 +252,8 @@ def home_page():
 <img class="hero-img" src="{p}img/vicolo-insegna-1080.webp" srcset="{p}img/vicolo-insegna-800.webp 800w, {p}img/vicolo-insegna-1080.webp 1080w, {p}img/vicolo-insegna-1920.webp 1920w" sizes="100vw" width="1920" height="960" fetchpriority="high" alt="L’insegna di legno del Ristorante degli Orti nel vicolo di pietra, con un vaso di piante">
 <div class="intro"><div class="wrap">
  <div>
-  <h1>{t("Vale la salita.", "Worth the climb.")}</h1>
-  <p class="lead">{t("Strangozzi, taglieri con la torta al testo, secondi al forno e al coccio, vini dell’Umbria. Dal 1985 in Salita degli Orti, un vicolo pedonale del centro storico di Assisi, a 50 metri da Piazza Santa Chiara.", "Strangozzi pasta, sharing boards with torta al testo flatbread, oven-roasted and clay-pot mains, and Umbrian wines. On Salita degli Orti since 1985: a pedestrian lane in Assisi’s old town, 50 metres from Piazza Santa Chiara.")}</p>
+  <h1>{t("Di\u00a0madre\u00a0in\u00a0figlia, dal\u00a01985.", "From\u00a0mother\u00a0to\u00a0daughter, since\u00a01985.")}</h1>
+  <p class="lead">{t("Strangozzi, taglieri con la torta al testo, secondi al forno e al coccio, vini dell’Umbria. Siamo in Salita degli Orti, un vicolo pedonale del centro storico di Assisi, a 50 metri da Piazza Santa Chiara.", "Strangozzi pasta, sharing boards with torta al testo flatbread, oven-roasted and clay-pot mains, and Umbrian wines. We’re on Salita degli Orti, a pedestrian lane in Assisi’s old town, 50 metres from Piazza Santa Chiara.")}</p>
  </div>
  <div class="card">
   <p class="today" id="status" aria-live="polite"><i></i><span id="stxt">{t("Pranzo e cena, chiuso il mercoledì", "Lunch and dinner, closed on Wednesdays")}</span></p>
