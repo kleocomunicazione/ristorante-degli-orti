@@ -289,7 +289,6 @@ def home_page():
   {dfig("cheesecake-frutti-di-bosco", "Cheesecake", "Cheesecake", "Ai frutti di bosco, fatta in casa", "Homemade, with wild berries", "dolci", "Cheesecake ai frutti di bosco nel bicchiere")}
  </div>
  <p class="trad-note">{t("C’è anche il Menù della tradizione: strangozzi alla norcina o foglie d’ulivo al pesto d’erbette, poi salsiccia umbra o strapazzata di uova alle verdure, e sorbetto al limone. Acqua, un quarto di vino della casa, caffè e coperto sono inclusi.", "There’s also a traditional set menu: strangozzi Norcia-style or olive-leaf pasta with herb pesto, followed by Umbrian sausage or scrambled eggs with vegetables, and a lemon sorbet to finish. Water, a quarter litre of house wine, coffee and cover charge are included.")}</p>
- <p class="gl-link"><a class="more" href="{U("menu", "#parole")}">{t("Strangozzi, torta al testo, scorzone: cosa sono", "Strangozzi, torta al testo, scorzone: what they are")}</a></p>
 </div></section>
 
 <section class="visit" id="orari" aria-labelledby="h-orari"><div class="wrap">
@@ -327,11 +326,6 @@ def menu_page():
         ("antipasti", "Antipasti", "Starters"), ("primi", "Primi", "Pasta & soups"), ("secondi", "Secondi", "Mains"),
         ("contorni", "Contorni", "Sides"), ("tradizione", "Menù della tradizione", "Set menu"),
         ("dolci", "Dolci", "Desserts"), ("vini", "Vini", "Wines"), ("bevande", "Bevande", "Drinks")])
-    gloss = "".join(f'<div><dt>{t(a, b)}</dt><dd>{t(c, d)}</dd></div>' for a, b, c, d in [
-        ("Strangozzi", "Strangozzi", "pasta umbra lunga, a sezione quadrata", "long, square-cut Umbrian pasta"),
-        ("Torta al testo", "Torta al testo", "pane basso umbro, cotto sulla piastra", "Umbrian flatbread cooked on a griddle, the testo"),
-        ("Scorzone", "Scorzone", "tartufo nero estivo", "summer black truffle"),
-        ("Al coccio", "Al coccio", "cotto in un tegame di terracotta", "cooked in a terracotta pot")])
     p = P()
     return head("menu",
             ("Menu · Ristorante degli Orti, Assisi", "Menu · Ristorante degli Orti, Assisi"),
@@ -354,7 +348,6 @@ def menu_page():
    <p>{t("Allergeni secondo il Regolamento UE 1169/2011. Per gli allergeni di bevande, vini e liquori chiedete al personale.", "Allergens as per EU Regulation 1169/2011. For allergens in drinks, wines and spirits, please ask our staff.")}</p>
    <p>{t("Se avete allergie o intolleranze, ditelo a chi vi serve.", "If you have any allergies or intolerances, please let your server know.")}</p>
   </div>
-  <div><h2 class="gl-h" id="parole">{t("Qualche parola del menu", "A few menu words")}</h2><dl class="gloss">{gloss}</dl></div>
  </div>
 </div></div>
 <section class="book" aria-labelledby="h-book"><div class="wrap">

@@ -203,3 +203,4 @@ footer .wrap.legal{display:block;border-top:1px solid #2b3f33;margin-top:28px;pa
 .legalpage h2{font-size:clamp(22px,2.6vw,28px);margin:32px 0 8px}
 .legalpage .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
 @media(max-width:480px){.intro h1{font-size:clamp(26px,8.4vw,34px)}}
+.notes{padding-bottom:32px}

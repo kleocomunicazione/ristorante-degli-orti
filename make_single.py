@@ -42,7 +42,7 @@ doc = re.sub(r"url\((fonts/[^)]+)\)", lambda m: "url(" + b64(m.group(1), "font/w
 router = """
 {
 /* due viste nello stesso file: home e menu */
-const MENU=['menu','antipasti','primi','secondi','contorni','insalate','tradizione','dolci','vini','bevande','parole'];
+const MENU=['menu','antipasti','primi','secondi','contorni','insalate','tradizione','dolci','vini','bevande'];
 const views=[...document.querySelectorAll('.view')],menuLinks=[...document.querySelectorAll('a[href="#menu"]')];
 let current='';
 function route(){
